@@ -12,6 +12,7 @@ function App() {
         </AuthProvider>
       </ToastProvider>
     </BrowserRouter>
+    <h1>Fitzone</h1>
   )
 }
 
